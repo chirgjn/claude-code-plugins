@@ -1,0 +1,10 @@
+{
+  "python": {
+    "command": "uv",
+    "args": ["run", "basedpyright-langserver", "--stdio"],
+    "extensionToLanguage": {
+      ".py": "python",
+      ".pyi": "python"
+    }
+  }
+}

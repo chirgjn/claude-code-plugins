@@ -1,0 +1,5 @@
+{
+  "name": "basedpyright-lsp",
+  "description": "Python language server using basedpyright for real-time type checking and code intelligence",
+  "version": "0.1.0"
+}
