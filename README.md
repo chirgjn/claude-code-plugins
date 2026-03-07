@@ -7,6 +7,7 @@ Claude Code plugins by Chirag Jain.
 | Plugin | Description |
 |---|---|
 | [basedpyright-lsp](plugins/basedpyright-lsp/) | Python language server using [basedpyright](https://github.com/DetachHead/basedpyright) for real-time type checking and code intelligence |
+| [vyasa](https://github.com/chirgjn/vyasa) | Automated documentation framework — agents that write, audit, and maintain project docs |
 
 ## Installation
 
