@@ -15,14 +15,15 @@
       "category": "development"
     },
     {
-      "name": "docpilot",
+      "name": "vyasa",
       "source": {
         "source": "url",
-        "url": "https://github.com/chirgjn/docpilot.git"
+        "url": "https://github.com/chirgjn/vyasa.git",
+        "path": "plugin"
       },
       "description": "Automated documentation framework — agents that write, audit, and maintain project docs so AI coding agents find the right information fast.",
       "category": "productivity",
-      "homepage": "https://github.com/chirgjn/docpilot"
+      "homepage": "https://github.com/chirgjn/vyasa"
     }
   ]
 }
